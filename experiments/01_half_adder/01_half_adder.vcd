@@ -1,0 +1,60 @@
+$date
+	Thu Dec  3 09:34:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_design $end
+$var wire 1 ! sum $end
+$var wire 1 " carry $end
+$var reg 1 # a $end
+$var reg 1 $ b $end
+$var reg 1 % exp_carry $end
+$var reg 1 & exp_sum $end
+$var integer 32 ' errors [31:0] $end
+$var integer 32 ( i [31:0] $end
+$scope module dut $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 " carry $end
+$var wire 1 ! sum $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 (
+b0 '
+x&
+x%
+0$
+0#
+0"
+0!
+$end
+#5000
+1!
+1$
+b1 (
+0%
+0&
+#10000
+1#
+0$
+b10 (
+1&
+#15000
+0!
+1"
+1$
+b11 (
+#20000
+b100 (
+1%
+0&

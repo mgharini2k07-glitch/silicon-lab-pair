@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Fri Dec  4 15:01:13 2026
+[*]
+[dumpfile] "/home/mgharini/Crucible/workspace/digital-design/experiments/04_full_adder_2bit/04_full_adder_2bit.vcd"
+[dumpfile_mtime] "Fri Dec  4 14:59:29 2026"
+[dumpfile_size] 1745
+[savefile] "/home/mgharini/Crucible/workspace/digital-design/experiments/04_full_adder_2bit/04_full_adder_2bit.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-14.749192 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 94
+[sst_expanded] 1
+[sst_vpaned_height] 158
+@28
+tb_design.a[1:0]
+tb_design.b[1:0]
+tb_design.cin
+tb_design.cout
+@29
+tb_design.sum[1:0]
+[pattern_trace] 1
+[pattern_trace] 0

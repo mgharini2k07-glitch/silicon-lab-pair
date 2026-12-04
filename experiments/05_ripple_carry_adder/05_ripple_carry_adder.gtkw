@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Fri Dec  4 15:15:02 2026
+[*]
+[dumpfile] "/home/mgharini/Crucible/workspace/digital-design/experiments/05_ripple_carry_adder/05_ripple_carry_adder.vcd"
+[dumpfile_mtime] "Fri Dec  4 15:13:31 2026"
+[dumpfile_size] 1835
+[savefile] "/home/mgharini/Crucible/workspace/digital-design/experiments/05_ripple_carry_adder/05_ripple_carry_adder.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-4.392199 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 94
+[sst_expanded] 1
+[sst_vpaned_height] 158
+@22
+tb_design.a[3:0]
+tb_design.b[3:0]
+@28
+tb_design.cin
+@22
+tb_design.sum[3:0]
+@29
+tb_design.cout
+[pattern_trace] 1
+[pattern_trace] 0

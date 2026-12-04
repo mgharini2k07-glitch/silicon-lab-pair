@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Fri Dec  4 14:37:37 2026
+[*]
+[dumpfile] "/home/mgharini/Crucible/workspace/digital-design/experiments/03_adder_circuit/03_adder_circuit.vcd"
+[dumpfile_mtime] "Fri Dec  4 14:35:13 2026"
+[dumpfile_size] 2839
+[savefile] "/home/mgharini/Crucible/workspace/digital-design/experiments/03_adder_circuit/03_adder_circuit.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-14.556550 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 94
+[sst_expanded] 1
+[sst_vpaned_height] 158
+@22
+tb_design.a[7:0]
+tb_design.b[7:0]
+@28
+tb_design.cin
+@22
+tb_design.sum[7:0]
+@29
+tb_design.cout
+[pattern_trace] 1
+[pattern_trace] 0
